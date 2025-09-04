@@ -1,0 +1,8 @@
+.vehicleGridSection {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.vehicleGrid .col {
+  margin-bottom: 2rem;
+}

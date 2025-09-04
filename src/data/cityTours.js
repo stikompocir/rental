@@ -1,0 +1,38 @@
+export const cityTours = [
+  {
+    id: 1,
+    name: 'Jakarta Historical Tour',
+    duration: '6 Hours',
+    price: 300000,
+    image: '/img/tours/historical/jakarta.png',
+    category: 'historical',
+    description: 'Explore the historical landmarks of Jakarta, from the old town of Batavia to the National Monument.',
+  },
+  {
+    id: 2,
+    name: 'Bandung Culinary Trip',
+    duration: '8 Hours',
+    price: 400000,
+    image: '/img/tours/food/bandung.png',
+    category: 'food',
+    description: 'A full day trip to taste the best of Bandung\'s culinary scene, from street food to fine dining.',
+  },
+  {
+    id: 3,
+    name: 'Bali Cultural Experience',
+    duration: '1 Day',
+    price: 600000,
+    image: '/img/tours/cultural/bali.png',
+    category: 'cultural',
+    description: 'Immerse yourself in the rich culture of Bali. Visit ancient temples, watch traditional dances, and interact with local artists.',
+  },
+  {
+    id: 4,
+    name: 'Mount Bromo Adventure',
+    duration: '2 Days 1 Night',
+    price: 1200000,
+    image: '/img/tours/adventure/bromo.png',
+    category: 'adventure',
+    description: 'An adventurous trip to witness the stunning sunrise over Mount Bromo and explore the surrounding volcanic landscape.',
+  },
+];

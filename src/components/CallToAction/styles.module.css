@@ -1,0 +1,17 @@
+.ctaSection {
+  padding: 4rem 0;
+  background-color: var(--ifm-color-primary-dark);
+  color: white;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.ctaSubtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}

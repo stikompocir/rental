@@ -1,0 +1,50 @@
+.vehicleCard {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.vehicleImage {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.vehicleCardBody {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.vehicleName {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.vehicleBrand {
+  color: var(--cr-text-light);
+  margin-bottom: 1rem;
+}
+
+.vehiclePriceContainer {
+  margin-top: auto;
+  margin-bottom: 1.5rem;
+}
+
+.vehiclePrice {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  margin: 0;
+}
+
+.priceUnit {
+  color: var(--cr-text-light);
+  font-size: 0.9rem;
+}
+
+.bookButton {
+  width: 100%;
+}
